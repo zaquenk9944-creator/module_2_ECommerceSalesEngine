@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../StudentDirectoryAPI/StudentDirectoryAPI.csproj" />
+  <Project Path="ECommerceSalesEngine/ECommerceSalesEngine.csproj" />
+</Solution>
